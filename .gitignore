@@ -41,3 +41,7 @@ coverage/
 
 # Claude (if needed in future)
 .claude/
+
+# Plans & documentation (Claude Code artifacts)
+plans/
+docs/
